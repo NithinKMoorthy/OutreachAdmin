@@ -42,6 +42,8 @@ This project is best shown as part of a broader full-stack system rather than as
 
 ## Running locally
 
+Copy `.env.example` to `.env` and fill in the EmailJS values (never commit `.env`).
+
 ```bash
 npm install
 npm start
